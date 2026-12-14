@@ -7,7 +7,11 @@ FILTERED_IDS = [84, 81, 96, 105, 139, 162, 170, 186, 204, 211, 229, 235, 392, 36
 
 
 def name_fix(name):
-    if name.isupper():
+    # russ stephenson fix
+    name = name.replace(
+        "(retired architect, urban designer & city councilor)", ""
+    )
+    if name.isupper() or name.islower():
         return name.title()
     return name
 
